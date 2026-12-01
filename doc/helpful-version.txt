@@ -1,4 +1,4 @@
-*helpful-version.txt*  Generated: 2026-11-26 06:49:38 UTC
+*helpful-version.txt*  Generated: 2026-12-01 14:13:36 UTC
 
 A listing of helptags with the versions they became available or were removed.
 
@@ -38788,6 +38788,10 @@ A listing of helptags with the versions they became available or were removed.
 
        Vim: +v9.1.0219 
 
+|enum-export|
+
+       Vim: +v9.2.1438 
+
 |enum-name|
 
        Vim: +v9.1.0219 
@@ -38795,6 +38799,10 @@ A listing of helptags with the versions they became available or were removed.
 |enum-ordinal|
 
        Vim: +v9.1.0219 
+
+|enum-type|
+
+       Vim: +v9.2.1438 
 
 |enum-values|
 
