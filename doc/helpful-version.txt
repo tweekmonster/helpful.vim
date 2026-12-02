@@ -1,4 +1,4 @@
-*helpful-version.txt*  Generated: 2026-12-01 14:13:36 UTC
+*helpful-version.txt*  Generated: 2026-12-02 20:02:30 UTC
 
 A listing of helptags with the versions they became available or were removed.
 
@@ -17728,6 +17728,11 @@ A listing of helptags with the versions they became available or were removed.
     Neovim: +v0.1.0 
        Vim: +v7.0001 
 
+|:startg|
+
+    Neovim: +nightly 
+       Vim: +v9.2.1441 
+
 |:startgreplace|
 
     Neovim: +v0.1.0 
@@ -17737,6 +17742,11 @@ A listing of helptags with the versions they became available or were removed.
 
     Neovim: +v0.1.0 
        Vim: +v7.0001 
+
+|:startr|
+
+    Neovim: +nightly 
+       Vim: +v9.2.1441 
 
 |:startreplace|
 
@@ -36354,6 +36364,10 @@ A listing of helptags with the versions they became available or were removed.
 
        Vim: +v9.1.1341 -v9.1.1933 
 
+|complete_refresh()|
+
+       Vim: +v9.2.1440 
+
 |completed_item-variable|
 
     Neovim: +v0.1.0 
@@ -39101,6 +39115,11 @@ A listing of helptags with the versions they became available or were removed.
 
     Neovim: +v0.1.0 
        Vim: +v7.0051 
+
+|ex-text-input|
+
+    Neovim: +nightly 
+       Vim: +v9.2.1441 
 
 |ex:|
 
