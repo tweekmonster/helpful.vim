@@ -7667,7 +7667,7 @@ complete_check()neovim:v0.1.0,vim:v7.0124,
 complete_info()neovim:v0.4.0,vim:v8.1.1068,
 complete_info_modeneovim:v0.4.0,vim:v8.1.1068,
 complete_match()vim:v9.1.1341,v9.1.1933
-complete_refresh()vim:v9.2.1440,
+complete_refresh()vim:v9.2.1440,v9.2.1470
 completed_item-variableneovim:v0.1.0,vim:v7.4.774,
 completion-functionsneovim:v0.1.0,vim:v7.3,
 complex-changeneovim:v0.1.0,vim:v7.0001,
