@@ -1,4 +1,4 @@
-*helpful-version.txt*  Generated: 2026-12-03 23:43:59 UTC
+*helpful-version.txt*  Generated: 2026-12-10 12:57:55 UTC
 
 A listing of helptags with the versions they became available or were removed.
 
@@ -74,7 +74,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |$NVIM_NOTTYFAST|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |$NVIM_RPLUGIN_MANIFEST|
 
@@ -82,7 +82,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |$NVIM_TERMDEFS|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |$NoDefaultCurrentDirectoryInExePath|
 
@@ -1683,7 +1683,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |'follow'|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |'formatexpr'|
 
@@ -2375,12 +2375,12 @@ A listing of helptags with the versions they became available or were removed.
 
 |'isp'|
 
-    Neovim: +v0.1.0 -nightly 
+    Neovim: +v0.1.0 -v0.13.0 
        Vim: +v7.0001 
 
 |'isprint'|
 
-    Neovim: +v0.1.0 -nightly 
+    Neovim: +v0.1.0 -v0.13.0 
        Vim: +v7.0001 
 
 |'joinspaces'|
@@ -3403,7 +3403,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |'nofollow'|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |'nofs'|
 
@@ -4090,7 +4090,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |'notf'|
 
-    Neovim: +nightly -v0.8.0 
+    Neovim: +v0.13.0 -v0.8.0 
        Vim: +v7.0001 
 
 |'notgc'|
@@ -4149,7 +4149,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |'nottyfast'|
 
-    Neovim: +nightly -v0.8.0 
+    Neovim: +v0.13.0 -v0.8.0 
        Vim: +v7.0001 
 
 |'notx'|
@@ -4250,7 +4250,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |'nowinpinned'|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |'nowiv'|
 
@@ -4268,7 +4268,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |'nowp'|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |'nowrap'|
 
@@ -4418,7 +4418,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |'packlockfile'|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |'packpath'|
 
@@ -4511,7 +4511,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |'plf'|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |'pm'|
 
@@ -4555,7 +4555,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |'previewpopup'|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
        Vim: +v8.1.1714 
 
 |'previewwindow'|
@@ -4648,7 +4648,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |'pvp'|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
        Vim: +v8.1.1714 
 
 |'pvw'|
@@ -4942,7 +4942,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |'scrolloffpad'|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
        Vim: +v9.2.0356 
 
 |'scrollopt'|
@@ -5251,7 +5251,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |'sop'|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
        Vim: +v9.2.0356 
 
 |'sourceany'|
@@ -6464,7 +6464,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |'tf'|
 
-    Neovim: +nightly -v0.8.0 
+    Neovim: +v0.13.0 -v0.8.0 
        Vim: +v7.0001 
 
 |'tfu'|
@@ -6654,7 +6654,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |'ttyfast'|
 
-    Neovim: +nightly -v0.8.0 
+    Neovim: +v0.13.0 -v0.8.0 
        Vim: +v7.0001 
 
 |'ttym'|
@@ -7082,7 +7082,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |'winpinned'|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |'winptydll'|
 
@@ -7142,7 +7142,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |'wp'|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |'wrap'|
 
@@ -8294,12 +8294,12 @@ A listing of helptags with the versions they became available or were removed.
 
 |--serverlist|
 
-    Neovim: +v0.7.0 -nightly 
+    Neovim: +v0.7.0 -v0.13.0 
        Vim: +v7.0001 
 
 |--servername|
 
-    Neovim: +v0.7.0 -nightly 
+    Neovim: +v0.7.0 -v0.13.0 
        Vim: +v7.0001 
 
 |--socketid|
@@ -8557,7 +8557,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |-ll|
 
-    Neovim: +v0.9.0 -nightly 
+    Neovim: +v0.9.0 -v0.13.0 
 
 |-m|
 
@@ -9223,7 +9223,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |/\_X|
 
-    Neovim: +v0.1.0 -nightly 
+    Neovim: +v0.1.0 -v0.13.0 
        Vim: +v7.0001 
 
 |/\_[]|
@@ -9951,7 +9951,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |0b|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
        Vim: +v9.2.0929 
 
 |0o|
@@ -11534,7 +11534,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |:RunOrContinue|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
        Vim: +v9.1.1756 
 
 |:RustEmitAsm|
@@ -11644,7 +11644,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |:ToggleBreak|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
        Vim: +v9.1.1756 
 
 |:Tutor|
@@ -12087,27 +12087,27 @@ A listing of helptags with the versions they became available or were removed.
 
 |:bc|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |:bcd|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |:bcd!|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |:bcd-|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |:bch|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |:bchdir|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |:bd|
 
@@ -13252,7 +13252,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |:detach!|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |:di|
 
@@ -13738,11 +13738,11 @@ A listing of helptags with the versions they became available or were removed.
 
 |:exm|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |:exmode|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |:exp|
 
@@ -14663,7 +14663,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |:lcd!|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |:lcd-|
 
@@ -15112,7 +15112,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |:log|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |:lol|
 
@@ -16035,11 +16035,11 @@ A listing of helptags with the versions they became available or were removed.
 
 |:packd|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |:packdel|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |:packl|
 
@@ -16053,11 +16053,11 @@ A listing of helptags with the versions they became available or were removed.
 
 |:packu|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |:packupdate|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |:pb|
 
@@ -16601,7 +16601,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |:restart!|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |:ret|
 
@@ -17730,7 +17730,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |:startg|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
        Vim: +v9.2.1441 
 
 |:startgreplace|
@@ -17745,7 +17745,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |:startr|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
        Vim: +v9.2.1441 
 
 |:startreplace|
@@ -18084,7 +18084,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |:syn-performance|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
        Vim: +v9.2.1237 
 
 |:syn-priority|
@@ -18409,7 +18409,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |:tcd!|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |:tcd-|
 
@@ -18813,11 +18813,11 @@ A listing of helptags with the versions they became available or were removed.
 
 |:upt|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |:uptime|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |:v|
 
@@ -18840,12 +18840,12 @@ A listing of helptags with the versions they became available or were removed.
 
 |:verb|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
        Vim: +v7.0001 
 
 |:verbose|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
        Vim: +v7.0001 
 
 |:verbose-cmd|
@@ -19716,6 +19716,10 @@ A listing of helptags with the versions they became available or were removed.
     Neovim: +v0.5.0 
        Vim: +v8.1.1303 
 
+|<Ins>|
+
+    Neovim: +v0.13.0 
+
 |<Insert>|
 
     Neovim: +v0.1.0 
@@ -20540,7 +20544,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |@#|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
        Vim: +v9.2.0705 
 
 |@/|
@@ -20702,7 +20706,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |BufModifiedSet|
 
-    Neovim: +v0.5.0 -nightly 
+    Neovim: +v0.5.0 -v0.13.0 
 
 |BufNew|
 
@@ -21417,7 +21421,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |ChanClose|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |ChanInfo|
 
@@ -21487,7 +21491,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |CmdAtom|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |CmdUndefined|
 
@@ -21580,7 +21584,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |Context|
 
-    Neovim: +v0.4.0 -nightly 
+    Neovim: +v0.4.0 -v0.13.0 
 
 |Cscope|
 
@@ -21696,7 +21700,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |DirReadPost|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |E|
 
@@ -21817,7 +21821,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |E1023|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
        Vim: +v8.2.1545 
 
 |E1024|
@@ -21969,7 +21973,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |E1058|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
        Vim: +v8.2.4189 
 
 |E1059|
@@ -22014,7 +22018,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |E1068|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
        Vim: +v8.2.4189 
 
 |E1069|
@@ -22147,7 +22151,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |E1098|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
        Vim: +v8.2.4258 
 
 |E1099|
@@ -22156,7 +22160,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |E11|
 
-    Neovim: +v0.1.0 -nightly 
+    Neovim: +v0.1.0 -v0.13.0 
        Vim: +v7.0001 
 
 |E110|
@@ -22318,7 +22322,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |E1132|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
        Vim: +v8.2.4258 
 
 |E1133|
@@ -22424,7 +22428,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |E1155|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
        Vim: +v8.2.2440 
 
 |E1156|
@@ -22514,12 +22518,12 @@ A listing of helptags with the versions they became available or were removed.
 
 |E1174|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
        Vim: +v8.2.4296 
 
 |E1175|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
        Vim: +v8.2.4296 
 
 |E1176|
@@ -22577,7 +22581,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |E1188|
 
-    Neovim: +v0.6.0 -nightly 
+    Neovim: +v0.6.0 -v0.13.0 
        Vim: +v8.2.2914 
 
 |E1189|
@@ -22654,7 +22658,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |E1203|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
        Vim: +v8.2.4296 
 
 |E1204|
@@ -22668,7 +22672,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |E1206|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
        Vim: +v8.2.4296 
 
 |E1207|
@@ -22691,17 +22695,17 @@ A listing of helptags with the versions they became available or were removed.
 
 |E1210|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
        Vim: +v8.2.4296 
 
 |E1211|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
        Vim: +v8.2.4296 
 
 |E1212|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
        Vim: +v8.2.4296 
 
 |E1213|
@@ -22733,7 +22737,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |E1219|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
        Vim: +v8.2.4296 
 
 |E122|
@@ -22743,7 +22747,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |E1220|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
        Vim: +v8.2.4296 
 
 |E1221|
@@ -22752,7 +22756,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |E1222|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
        Vim: +v8.2.4296 
 
 |E1223|
@@ -22765,12 +22769,12 @@ A listing of helptags with the versions they became available or were removed.
 
 |E1225|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
        Vim: +v8.2.4296 
 
 |E1226|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
        Vim: +v8.2.4296 
 
 |E1227|
@@ -22825,7 +22829,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |E1238|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
        Vim: +v8.2.4296 
 
 |E1239|
@@ -22888,7 +22892,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |E1250|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
        Vim: +v8.2.4296 
 
 |E1251|
@@ -22897,7 +22901,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |E1252|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
        Vim: +v8.2.4296 
 
 |E1253|
@@ -22915,7 +22919,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |E1256|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
        Vim: +v8.2.4296 
 
 |E1257|
@@ -22957,7 +22961,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |E1265|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
        Vim: +v8.2.4296 
 
 |E1266|
@@ -22995,7 +22999,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |E1273|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
        Vim: +v9.0.0108 
 
 |E1274|
@@ -23023,7 +23027,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |E1279|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
        Vim: +v9.0.0108 
 
 |E128|
@@ -23089,7 +23093,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |E1292|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
        Vim: +v9.0.0108 
 
 |E1293|
@@ -23110,7 +23114,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |E1297|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
        Vim: +v9.0.0336 
 
 |E1298|
@@ -23129,7 +23133,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |E130|
 
-    Neovim: +nightly -v0.7.0 
+    Neovim: +v0.13.0 -v0.7.0 
        Vim: +v7.0001 -v8.2.4047 
 
 |E1300|
@@ -23181,7 +23185,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |E1310|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
        Vim: +v9.0.0904 
 
 |E1311|
@@ -23190,7 +23194,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |E1312|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
        Vim: +v9.0.0913 
 
 |E1313|
@@ -23495,7 +23499,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |E138|
 
-    Neovim: +nightly -v0.2.0 
+    Neovim: +v0.13.0 -v0.2.0 
        Vim: +v7.0001 
 
 |E1380|
@@ -24049,7 +24053,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |E1549|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
        Vim: +v9.1.1557 
 
 |E155|
@@ -24138,7 +24142,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |E1568|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
        Vim: +v9.1.1703 
 
 |E1569|
@@ -24181,12 +24185,12 @@ A listing of helptags with the versions they became available or were removed.
 
 |E1577|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
        Vim: +v9.2.0458 
 
 |E1578|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
        Vim: +v9.2.0524 
 
 |E158|
@@ -24451,7 +24455,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |E199|
 
-    Neovim: +v0.1.0 -nightly 
+    Neovim: +v0.1.0 -v0.13.0 
        Vim: +v7.0001 
 
 |E20|
@@ -25204,7 +25208,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |E338|
 
-    Neovim: +v0.1.0 -nightly 
+    Neovim: +v0.1.0 -v0.13.0 
        Vim: +v7.0001 
 
 |E339|
@@ -25319,7 +25323,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |E359|
 
-    Neovim: +nightly -v0.2.0 
+    Neovim: +v0.13.0 -v0.2.0 
        Vim: +v7.0001 
 
 |E36|
@@ -25838,7 +25842,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |E454|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
        Vim: +v8.2.4047 -v7.4.1425 
 
 |E455|
@@ -26096,15 +26100,15 @@ A listing of helptags with the versions they became available or were removed.
 
 |E5000|
 
-    Neovim: +nightly -v0.6.0 
+    Neovim: +v0.13.0 -v0.6.0 
 
 |E5001|
 
-    Neovim: +nightly -v0.6.0 
+    Neovim: +v0.13.0 -v0.6.0 
 
 |E5002|
 
-    Neovim: +nightly -v0.6.0 
+    Neovim: +v0.13.0 -v0.6.0 
 
 |E5003|
 
@@ -26120,11 +26124,11 @@ A listing of helptags with the versions they became available or were removed.
 
 |E5006|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |E5007|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |E5009|
 
@@ -26137,7 +26141,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |E5010|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |E502|
 
@@ -26164,7 +26168,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |E5042|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |E505|
 
@@ -26173,7 +26177,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |E5050|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |E506|
 
@@ -26182,7 +26186,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |E5060|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |E507|
 
@@ -26191,11 +26195,11 @@ A listing of helptags with the versions they became available or were removed.
 
 |E5070|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |E5071|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |E508|
 
@@ -26223,15 +26227,15 @@ A listing of helptags with the versions they became available or were removed.
 
 |E5100|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |E5101|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |E5102|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |E5107|
 
@@ -26279,7 +26283,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |E5117|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |E512|
 
@@ -26333,11 +26337,11 @@ A listing of helptags with the versions they became available or were removed.
 
 |E5200|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |E5201|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |E521|
 
@@ -26355,7 +26359,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |E523|
 
-    Neovim: +nightly -v0.9.0 
+    Neovim: +v0.13.0 -v0.9.0 
        Vim: +v7.0001 
 
 |E524|
@@ -26394,7 +26398,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |E5299|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |E53|
 
@@ -26408,7 +26412,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |E5300|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |E531|
 
@@ -26470,7 +26474,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |E5401|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |E5402|
 
@@ -26494,7 +26498,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |E5407|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |E541|
 
@@ -26508,7 +26512,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |E5420|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |E5422|
 
@@ -26529,7 +26533,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |E544|
 
-    Neovim: +nightly -v0.10.0 
+    Neovim: +v0.13.0 -v0.10.0 
        Vim: +v7.0001 
 
 |E545|
@@ -26644,11 +26648,11 @@ A listing of helptags with the versions they became available or were removed.
 
 |E5601|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |E5602|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |E561|
 
@@ -26711,7 +26715,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |E5700|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |E571|
 
@@ -26728,7 +26732,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |E574|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
        Vim: +v7.0001 
 
 |E575|
@@ -26747,7 +26751,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |E5768|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |E577|
 
@@ -26775,43 +26779,43 @@ A listing of helptags with the versions they became available or were removed.
 
 |E5800|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |E5801|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |E5802|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |E5803|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |E5804|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |E5805|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |E5806|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |E5807|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |E5808|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |E5809|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |E581|
 
@@ -26820,11 +26824,11 @@ A listing of helptags with the versions they became available or were removed.
 
 |E5810|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |E5811|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |E582|
 
@@ -26933,7 +26937,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |E6000|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |E601|
 
@@ -26996,11 +27000,11 @@ A listing of helptags with the versions they became available or were removed.
 
 |E6101|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |E6102|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |E611|
 
@@ -27018,17 +27022,17 @@ A listing of helptags with the versions they became available or were removed.
 
 |E614|
 
-    Neovim: +v0.1.0 -nightly 
+    Neovim: +v0.1.0 -v0.13.0 
        Vim: +v9.0.1975 -v9.2.0507 
 
 |E615|
 
-    Neovim: +v0.1.0 -nightly 
+    Neovim: +v0.1.0 -v0.13.0 
        Vim: +v7.0001 -v8.2.4727 
 
 |E616|
 
-    Neovim: +v0.1.0 -nightly 
+    Neovim: +v0.1.0 -v0.13.0 
        Vim: +v9.0.1975 -v8.2.4727 
 
 |E617|
@@ -27210,7 +27214,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |E654|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
        Vim: +v8.2.4189 -v7.4.1761 
 
 |E655|
@@ -28543,7 +28547,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |E901|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
        Vim: +v7.4.1229 
 
 |E902|
@@ -28552,12 +28556,12 @@ A listing of helptags with the versions they became available or were removed.
 
 |E903|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
        Vim: +v7.4.1229 
 
 |E904|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
        Vim: +v7.4.1229 
 
 |E905|
@@ -28567,7 +28571,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |E906|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
        Vim: +v7.4.1274 
 
 |E907|
@@ -28577,12 +28581,12 @@ A listing of helptags with the versions they became available or were removed.
 
 |E908|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
        Vim: +v7.4.1274 
 
 |E909|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
        Vim: +v7.4.1274 
 
 |E91|
@@ -28642,7 +28646,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |E921|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
        Vim: +v7.4.1560 
 
 |E922|
@@ -28677,12 +28681,12 @@ A listing of helptags with the versions they became available or were removed.
 
 |E928|
 
-    Neovim: +nightly -v0.6.0 
+    Neovim: +v0.13.0 -v0.6.0 
        Vim: +v7.4.1806 
 
 |E929|
 
-    Neovim: +v0.2.0 -nightly 
+    Neovim: +v0.2.0 -v0.13.0 
        Vim: +v7.4.1926 
 
 |E93|
@@ -28779,12 +28783,12 @@ A listing of helptags with the versions they became available or were removed.
 
 |E947|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
        Vim: +v8.0.0864 
 
 |E948|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
        Vim: +v8.0.0960 
 
 |E949|
@@ -28871,7 +28875,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |E964|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
        Vim: +v8.2.0935 -v8.2.0980 
 
 |E965|
@@ -28880,7 +28884,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |E966|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
        Vim: +v8.1.0579 
 
 |E967|
@@ -29401,7 +29405,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |Iter:count()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |Iter:each()|
 
@@ -29421,7 +29425,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |Iter:flatten()|
 
-    Neovim: +v0.10.0 -nightly 
+    Neovim: +v0.10.0 -v0.13.0 
 
 |Iter:fold()|
 
@@ -29453,7 +29457,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |Iter:pop()|
 
-    Neovim: +v0.10.0 -nightly 
+    Neovim: +v0.10.0 -v0.13.0 
 
 |Iter:reduce()|
 
@@ -29461,19 +29465,19 @@ A listing of helptags with the versions they became available or were removed.
 
 |Iter:rev()|
 
-    Neovim: +v0.10.0 -nightly 
+    Neovim: +v0.10.0 -v0.13.0 
 
 |Iter:rfind()|
 
-    Neovim: +v0.10.0 -nightly 
+    Neovim: +v0.10.0 -v0.13.0 
 
 |Iter:rpeek()|
 
-    Neovim: +v0.10.0 -nightly 
+    Neovim: +v0.10.0 -v0.13.0 
 
 |Iter:rskip()|
 
-    Neovim: +v0.10.0 -nightly 
+    Neovim: +v0.10.0 -v0.13.0 
 
 |Iter:skip()|
 
@@ -29481,7 +29485,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |Iter:slice()|
 
-    Neovim: +v0.10.0 -nightly 
+    Neovim: +v0.10.0 -v0.13.0 
 
 |Iter:take()|
 
@@ -29497,31 +29501,31 @@ A listing of helptags with the versions they became available or were removed.
 
 |IterArray:flatten()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |IterArray:pop()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |IterArray:rev()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |IterArray:rfind()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |IterArray:rpeek()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |IterArray:rskip()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |IterArray:slice()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |J|
 
@@ -30148,27 +30152,27 @@ A listing of helptags with the versions they became available or were removed.
 
 |Pos:cursor()|
 
-    Neovim: +v0.12.0 -nightly 
+    Neovim: +v0.12.0 -v0.13.0 
 
 |Pos:extmark()|
 
-    Neovim: +v0.12.0 -nightly 
+    Neovim: +v0.12.0 -v0.13.0 
 
 |Pos:lsp()|
 
-    Neovim: +v0.12.0 -nightly 
+    Neovim: +v0.12.0 -v0.13.0 
 
 |Pos:to_cursor()|
 
-    Neovim: +v0.12.0 -nightly 
+    Neovim: +v0.12.0 -v0.13.0 
 
 |Pos:to_extmark()|
 
-    Neovim: +v0.12.0 -nightly 
+    Neovim: +v0.12.0 -v0.13.0 
 
 |Pos:to_lsp()|
 
-    Neovim: +v0.12.0 -nightly 
+    Neovim: +v0.12.0 -v0.13.0 
 
 |Posix|
 
@@ -30453,39 +30457,39 @@ A listing of helptags with the versions they became available or were removed.
 
 |Range:cursor()|
 
-    Neovim: +v0.12.0 -nightly 
+    Neovim: +v0.12.0 -v0.13.0 
 
 |Range:extmark()|
 
-    Neovim: +v0.12.0 -nightly 
+    Neovim: +v0.12.0 -v0.13.0 
 
 |Range:has()|
 
-    Neovim: +v0.12.0 -nightly 
+    Neovim: +v0.12.0 -v0.13.0 
 
 |Range:intersect()|
 
-    Neovim: +v0.12.0 -nightly 
+    Neovim: +v0.12.0 -v0.13.0 
 
 |Range:is_empty()|
 
-    Neovim: +v0.12.0 -nightly 
+    Neovim: +v0.12.0 -v0.13.0 
 
 |Range:lsp()|
 
-    Neovim: +v0.12.0 -nightly 
+    Neovim: +v0.12.0 -v0.13.0 
 
 |Range:to_cursor()|
 
-    Neovim: +v0.12.0 -nightly 
+    Neovim: +v0.12.0 -v0.13.0 
 
 |Range:to_extmark()|
 
-    Neovim: +v0.12.0 -nightly 
+    Neovim: +v0.12.0 -v0.13.0 
 
 |Range:to_lsp()|
 
-    Neovim: +v0.12.0 -nightly 
+    Neovim: +v0.12.0 -v0.13.0 
 
 |RecordingEnter|
 
@@ -30601,15 +30605,15 @@ A listing of helptags with the versions they became available or were removed.
 
 |Semaphore:acquire()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |Semaphore:release()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |Semaphore:with()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |Session|
 
@@ -30638,7 +30642,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |SessionWritePre|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |ShellCmdPost|
 
@@ -30717,7 +30721,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |SystemObj:close()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |SystemObj:is_closing()|
 
@@ -30989,7 +30993,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |TabMoved|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |TabNew|
 
@@ -31002,39 +31006,39 @@ A listing of helptags with the versions they became available or were removed.
 
 |Task:close()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |Task:completed()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |Task:detach()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |Task:on_complete()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |Task:pwait()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |Task:raise_on_error()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |Task:status()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |Task:traceback()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |Task:wait()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |Tcl|
 
@@ -31137,12 +31141,12 @@ A listing of helptags with the versions they became available or were removed.
 
 |TextPutPost|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
        Vim: +v9.2.0470 
 
 |TextPutPre|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
        Vim: +v9.2.0470 
 
 |TextYankPost|
@@ -31578,7 +31582,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |ZR|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |ZZ|
 
@@ -31748,7 +31752,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |[C|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |[CTRL-L|
 
@@ -31992,7 +31996,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |]C|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |]CTRL-L|
 
@@ -32497,7 +32501,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |action-repeat|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |active-buffer|
 
@@ -32733,7 +32737,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |al|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |aleph|
 
@@ -32742,12 +32746,12 @@ A listing of helptags with the versions they became available or were removed.
 
 |algol68|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
        Vim: +v9.2.0397 
 
 |algol68_no_preludes|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
        Vim: +v9.2.0397 
 
 |algol68_symbolic_operators|
@@ -32909,7 +32913,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |api-lines|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |api-lua-detach|
 
@@ -32933,7 +32937,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |api-string|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |api-tabpage|
 
@@ -33620,7 +33624,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |b:rustfmt_autosave_if_config_present|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
        Vim: +v9.2.0285 
 
 |b:term_title|
@@ -34105,7 +34109,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |buffer-open|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |buffer-reuse|
 
@@ -34850,7 +34854,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |c_no_c29|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
        Vim: +v9.2.1124 
 
 |c_no_c99|
@@ -34919,7 +34923,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |cascading-variable|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |case|
 
@@ -35661,7 +35665,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |client-server-name|
 
-    Neovim: +v0.7.0 -nightly 
+    Neovim: +v0.7.0 -v0.13.0 
        Vim: +v8.0.0837 
 
 |clientserver|
@@ -35816,11 +35820,11 @@ A listing of helptags with the versions they became available or were removed.
 
 |cmdatom|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |cmdatom-macro|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |cmdbang-variable|
 
@@ -36430,19 +36434,19 @@ A listing of helptags with the versions they became available or were removed.
 
 |context|
 
-    Neovim: +v0.4.0 -nightly 
+    Neovim: +v0.4.0 -v0.13.0 
 
 |context-dict|
 
-    Neovim: +v0.4.0 -nightly 
+    Neovim: +v0.4.0 -v0.13.0 
 
 |context-stack|
 
-    Neovim: +v0.4.0 -nightly 
+    Neovim: +v0.4.0 -v0.13.0 
 
 |context-types|
 
-    Neovim: +v0.4.0 -nightly 
+    Neovim: +v0.4.0 -v0.13.0 
 
 |context.vim|
 
@@ -37089,27 +37093,27 @@ A listing of helptags with the versions they became available or were removed.
 
 |ctx-functions|
 
-    Neovim: +v0.4.0 -nightly 
+    Neovim: +v0.4.0 -v0.13.0 
 
 |ctxget()|
 
-    Neovim: +v0.4.0 -nightly 
+    Neovim: +v0.4.0 -v0.13.0 
 
 |ctxpop()|
 
-    Neovim: +v0.4.0 -nightly 
+    Neovim: +v0.4.0 -v0.13.0 
 
 |ctxpush()|
 
-    Neovim: +v0.4.0 -nightly 
+    Neovim: +v0.4.0 -v0.13.0 
 
 |ctxset()|
 
-    Neovim: +v0.4.0 -nightly 
+    Neovim: +v0.4.0 -v0.13.0 
 
 |ctxsize()|
 
-    Neovim: +v0.4.0 -nightly 
+    Neovim: +v0.4.0 -v0.13.0 
 
 |ctype-variable|
 
@@ -37479,7 +37483,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |deferred|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |define-function|
 
@@ -37599,7 +37603,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |detachable|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |dev|
 
@@ -37635,11 +37639,11 @@ A listing of helptags with the versions they became available or were removed.
 
 |dev-cmdatom|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |dev-conceal|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |dev-doc|
 
@@ -37647,7 +37651,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |dev-error-codes|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |dev-error-patterns|
 
@@ -37659,15 +37663,15 @@ A listing of helptags with the versions they became available or were removed.
 
 |dev-excmd|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |dev-extmarks|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |dev-filesystem|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |dev-filter-test|
 
@@ -37687,11 +37691,11 @@ A listing of helptags with the versions they became available or were removed.
 
 |dev-interface-patterns|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |dev-internals-howto|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |dev-jargon|
 
@@ -37699,7 +37703,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |dev-layout|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |dev-lua|
 
@@ -37715,7 +37719,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |dev-multicursor|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |dev-name-api|
 
@@ -37739,19 +37743,19 @@ A listing of helptags with the versions they became available or were removed.
 
 |dev-new-event|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |dev-new-excmd|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |dev-new-vimfn|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |dev-patterns|
 
-    Neovim: +v0.10.0 -nightly 
+    Neovim: +v0.10.0 -v0.13.0 
 
 |dev-provider|
 
@@ -37767,7 +37771,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |dev-state|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |dev-style|
 
@@ -37807,11 +37811,11 @@ A listing of helptags with the versions they became available or were removed.
 
 |dev-test-harness-isolation|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |dev-test-plugin|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |dev-theme|
 
@@ -37863,19 +37867,19 @@ A listing of helptags with the versions they became available or were removed.
 
 |dev-vimpatch-code-differences|
 
-    Neovim: +v0.10.0 -nightly 
+    Neovim: +v0.10.0 -v0.13.0 
 
 |dev-vimpatch-diff|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |dev-vimpatch-doc|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |dev-vimpatch-documentation|
 
-    Neovim: +v0.10.0 -nightly 
+    Neovim: +v0.10.0 -v0.13.0 
 
 |dev-vimpatch-filetype|
 
@@ -37883,27 +37887,27 @@ A listing of helptags with the versions they became available or were removed.
 
 |dev-vimpatch-list-impl|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |dev-vimpatch-list-management|
 
-    Neovim: +v0.10.0 -nightly 
+    Neovim: +v0.10.0 -v0.13.0 
 
 |dev-vimpatch-na|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |dev-vimpatch-not-applicable|
 
-    Neovim: +v0.10.0 -nightly 
+    Neovim: +v0.10.0 -v0.13.0 
 
 |dev-vimpatch-pr|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |dev-vimpatch-pull-requests|
 
-    Neovim: +v0.10.0 -nightly 
+    Neovim: +v0.10.0 -v0.13.0 
 
 |dev-vimpatch-quickstart|
 
@@ -38254,27 +38258,31 @@ A listing of helptags with the versions they became available or were removed.
 
 |dir|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |dir-config|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |dir-decorate|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |dir-disable|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |dir-mappings|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |dir-render|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
+
+|dir.lua|
+
+    Neovim: +v0.13.0 
 
 |dircolors-syntax|
 
@@ -38477,7 +38485,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |dot-repeat|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |double-click|
 
@@ -38597,7 +38605,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |edit-repeat|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |edit-window|
 
@@ -38736,7 +38744,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |emacs-eshell|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |emacs-keys|
 
@@ -39057,7 +39065,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |event-data-types|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |event-loop|
 
@@ -39118,7 +39126,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |ex-text-input|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
        Vim: +v9.2.1441 
 
 |ex:|
@@ -39132,7 +39140,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |excalibur|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |except-autocmd|
 
@@ -39264,7 +39272,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |exitreason-variable|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |exp()|
 
@@ -40456,15 +40464,15 @@ A listing of helptags with the versions they became available or were removed.
 
 |foo-intro|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |foo-mappings|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |foo-options|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |for|
 
@@ -40648,7 +40656,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |ft-algol68-syntax|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
        Vim: +v9.2.0397 
 
 |ft-ant-syntax|
@@ -40723,12 +40731,12 @@ A listing of helptags with the versions they became available or were removed.
 
 |ft-bats-syntax|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
        Vim: +v9.2.1254 
 
 |ft-beancount-plugin|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
        Vim: +v9.2.0635 
 
 |ft-c-occult|
@@ -40871,7 +40879,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |ft-directory|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |ft-docbk-syntax|
 
@@ -41071,12 +41079,12 @@ A listing of helptags with the versions they became available or were removed.
 
 |ft-icalendar-plugin|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
        Vim: +v9.2.1128 
 
 |ft-icalendar-syntax|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
        Vim: +v9.2.1128 
 
 |ft-idris2-indent|
@@ -41193,7 +41201,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |ft-luau-plugin|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
        Vim: +v9.2.0677 
 
 |ft-mail-plugin|
@@ -41799,7 +41807,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |ft_recommended_style|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
        Vim: +v9.2.0539 
 
 |ft_rust.txt|
@@ -42371,7 +42379,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |g:ftplugin_java_source_path|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |g:ftplugin_rust_source_path|
 
@@ -42624,7 +42632,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |g:icalendar_folding|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
        Vim: +v9.2.1128 
 
 |g:lf_shell_syntax|
@@ -42638,11 +42646,11 @@ A listing of helptags with the versions they became available or were removed.
 
 |g:loaded_nvim_dir_plugin|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |g:loaded_nvim_zip_plugin|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |g:loaded_perl_provider|
 
@@ -42676,7 +42684,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |g:luau_folding|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
        Vim: +v9.2.0677 
 
 |g:man_hardwrap|
@@ -43613,7 +43621,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |g:typst_recommended_style|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
        Vim: +v9.2.0762 
 
 |g:var|
@@ -43701,22 +43709,22 @@ A listing of helptags with the versions they became available or were removed.
 
 |g:zipPlugin_ext|
 
-    Neovim: +v0.2.0 -nightly 
+    Neovim: +v0.2.0 -v0.13.0 
        Vim: +v8.0.0006 
 
 |g:zip_exec|
 
-    Neovim: +v0.10.0 -nightly 
+    Neovim: +v0.10.0 -v0.13.0 
        Vim: +v9.0.2092 
 
 |g:zip_extractcmd|
 
-    Neovim: +v0.2.0 -nightly 
+    Neovim: +v0.2.0 -v0.13.0 
        Vim: +v8.0.0006 
 
 |g:zip_nomax|
 
-    Neovim: +v0.1.0 -nightly 
+    Neovim: +v0.1.0 -v0.13.0 
        Vim: +v7.2a 
 
 |g:zip_pwsh|
@@ -43725,17 +43733,17 @@ A listing of helptags with the versions they became available or were removed.
 
 |g:zip_shq|
 
-    Neovim: +v0.1.0 -nightly 
+    Neovim: +v0.1.0 -v0.13.0 
        Vim: +v7.2a -v9.2.0678 
 
 |g:zip_unzipcmd|
 
-    Neovim: +v0.1.0 -nightly 
+    Neovim: +v0.1.0 -v0.13.0 
        Vim: +v7.1b 
 
 |g:zip_zipcmd|
 
-    Neovim: +v0.1.0 -nightly 
+    Neovim: +v0.1.0 -v0.13.0 
        Vim: +v7.1b 
 
 |g;|
@@ -43913,7 +43921,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |g_CTRL-A|
 
-    Neovim: +nightly -v0.1.2 
+    Neovim: +v0.13.0 -v0.1.2 
        Vim: +v7.0001 
 
 |g_CTRL-G|
@@ -45512,7 +45520,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |help-block|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |help-buffer-options|
 
@@ -45525,7 +45533,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |help-column-heading|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |help-context|
 
@@ -45539,31 +45547,31 @@ A listing of helptags with the versions they became available or were removed.
 
 |help-definition|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |help-h1|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |help-h2|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |help-h3|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |help-h4|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |help-heading|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |help-list|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |help-notation|
 
@@ -45572,7 +45580,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |help-spec|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |help-summary|
 
@@ -45581,15 +45589,15 @@ A listing of helptags with the versions they became available or were removed.
 
 |help-table|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |help-tag|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |help-tag-heading|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |help-toc-install|
 
@@ -45602,7 +45610,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |help-url|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |help-writing|
 
@@ -46079,7 +46087,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |hl-FLoatShadowThrough|
 
-    Neovim: +v0.12.0 -nightly 
+    Neovim: +v0.12.0 -v0.13.0 
 
 |hl-FloatBorder|
 
@@ -46095,7 +46103,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |hl-FloatShadowThrough|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |hl-FloatTitle|
 
@@ -46250,11 +46258,11 @@ A listing of helptags with the versions they became available or were removed.
 
 |hl-MCursor|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |hl-MCursorVisual|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |hl-MatchParen|
 
@@ -46738,7 +46746,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |hl-StatusLineRemote|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |hl-StatusLineTerm|
 
@@ -47833,7 +47841,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |il|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |image|
 
@@ -48028,7 +48036,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |indent-guides|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |indent.txt|
 
@@ -48161,7 +48169,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |ins-repeat|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |ins-reverse|
 
@@ -48827,7 +48835,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |key-chord|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |key-codes|
 
@@ -48935,6 +48943,10 @@ A listing of helptags with the versions they became available or were removed.
 
     Neovim: +v0.1.0 
        Vim: +v7.0001 
+
+|keypad-insert|
+
+    Neovim: +v0.13.0 
 
 |keypad-minus|
 
@@ -49497,7 +49509,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |log-files|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |log10()|
 
@@ -49641,7 +49653,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |lsp-activate|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |lsp-api|
 
@@ -49665,7 +49677,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |lsp-buf-working-dir|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |lsp-client|
 
@@ -49769,7 +49781,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |lsp-incremental-selection|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |lsp-inlay_hint|
 
@@ -49849,7 +49861,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |lsp-server|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |lsp-sync|
 
@@ -49922,11 +49934,11 @@ A listing of helptags with the versions they became available or were removed.
 
 |lua-async|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |lua-async.txt|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |lua-aux|
 
@@ -50213,7 +50225,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |lua-guide-interrupt|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |lua-guide-mappings|
 
@@ -50491,7 +50503,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |lua-plugin-open-file|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |lua-plugin-troubleshooting|
 
@@ -52147,7 +52159,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |luv-address-families|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |luv-async-handle|
 
@@ -52199,7 +52211,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |luv-fs-modification-times|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |luv-fs-poll-handle|
 
@@ -52207,7 +52219,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |luv-functions-vs-methods|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |luv-idle-handle|
 
@@ -52219,7 +52231,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |luv-libuv-in-lua|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |luv-metrics-operations|
 
@@ -52231,7 +52243,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |luv-module-layout|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |luv-pipe-handle|
 
@@ -52251,7 +52263,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |luv-pseudo-types|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |luv-reference-counting|
 
@@ -52263,11 +52275,11 @@ A listing of helptags with the versions they became available or were removed.
 
 |luv-signals|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |luv-socket-types|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |luv-stream-handle|
 
@@ -52275,19 +52287,19 @@ A listing of helptags with the versions they became available or were removed.
 
 |luv-string-manipulation|
 
-    Neovim: +v0.11.0 -nightly 
+    Neovim: +v0.11.0 -v0.13.0 
 
 |luv-string-manipulation-functions|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |luv-synchronous-vs-asynchronous-functions|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |luv-tcp-echo-server-example|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |luv-tcp-handle|
 
@@ -52311,7 +52323,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |luv-tty-modes|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |luv-udp-handle|
 
@@ -52323,59 +52335,59 @@ A listing of helptags with the versions they became available or were removed.
 
 |luv_dir_t:closedir()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |luv_dir_t:readdir()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |luv_sem_t:post()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |luv_sem_t:trywait()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |luv_sem_t:wait()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |luv_thread_t:detach()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |luv_thread_t:equal()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |luv_thread_t:getaffinity()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |luv_thread_t:getname()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |luv_thread_t:getpriority()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |luv_thread_t:join()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |luv_thread_t:setaffinity()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |luv_thread_t:setpriority()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |luv_work_ctx_t:queue()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |luvref|
 
@@ -53262,27 +53274,27 @@ A listing of helptags with the versions they became available or were removed.
 
 |mcursor|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |mcursor-api|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |mcursor-clear|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |mcursor-examples|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |mcursor-limitations|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |mcursor-mouse|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |menu-changes-5.4|
 
@@ -53556,7 +53568,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |motion-repeat|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |motion.txt|
 
@@ -53580,6 +53592,10 @@ A listing of helptags with the versions they became available or were removed.
 |mouse-reporting|
 
        Vim: +v9.0.1168 
+
+|mouse-scroll-keys|
+
+    Neovim: +v0.13.0 
 
 |mouse-scrolling-off|
 
@@ -53859,7 +53875,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |multicursor|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |multilang|
 
@@ -54128,7 +54144,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |netrw|
 
-    Neovim: +nightly -v0.11.0 
+    Neovim: +v0.13.0 -v0.11.0 
        Vim: +v9.1.1206 -v9.1.1026 
 
 |netrw-%|
@@ -55793,11 +55809,11 @@ A listing of helptags with the versions they became available or were removed.
 
 |news-0.12|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |news-0.12.txt|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |news-0.9|
 
@@ -55814,10 +55830,6 @@ A listing of helptags with the versions they became available or were removed.
 |news-breaking|
 
     Neovim: +v0.9.0 
-
-|news-breaking-dev|
-
-    Neovim: +nightly 
 
 |news-changed|
 
@@ -55868,7 +55880,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |no-modeline-option|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |no-type-checking|
 
@@ -56151,13 +56163,17 @@ A listing of helptags with the versions they became available or were removed.
 
     Neovim: +v0.1.0 -v0.1.5 
 
+|nvim-vision|
+
+    Neovim: +v0.13.0 
+
 |nvim.spellfile.Config|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |nvim.spellfile.Opts|
 
-    Neovim: +v0.12.0 -nightly 
+    Neovim: +v0.12.0 -v0.13.0 
 
 |nvim.txt|
 
@@ -56177,11 +56193,11 @@ A listing of helptags with the versions they became available or were removed.
 
 |nvim__chan_set_detach()|
 
-    Neovim: +v0.12.0 -nightly 
+    Neovim: +v0.12.0 -v0.13.0 
 
 |nvim__cmdwin_set()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |nvim__complete_set()|
 
@@ -56257,7 +56273,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |nvim__set_restart_on_crash()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |nvim__stats()|
 
@@ -56453,7 +56469,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |nvim_chan_set()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |nvim_clear_autocmds()|
 
@@ -57001,7 +57017,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |nvim_win_resize()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |nvim_win_set_buf()|
 
@@ -57017,7 +57033,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |nvim_win_set_height()|
 
-    Neovim: +v0.2.0 -nightly 
+    Neovim: +v0.2.0 -v0.13.0 
 
 |nvim_win_set_hl_ns()|
 
@@ -57033,7 +57049,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |nvim_win_set_width()|
 
-    Neovim: +v0.2.0 -nightly 
+    Neovim: +v0.2.0 -v0.13.0 
 
 |nvim_win_text_height()|
 
@@ -57162,7 +57178,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |old-zip|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |oldfiles-variable|
 
@@ -57250,7 +57266,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |open-file|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |opening-window|
 
@@ -58208,7 +58224,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |pi_zip.txt|
 
-    Neovim: +v0.1.0 -nightly 
+    Neovim: +v0.1.0 -v0.13.0 
        Vim: +v7.0e06 
 
 |pkzip|
@@ -58257,7 +58273,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |plugins|
 
-    Neovim: +v0.12.0 -nightly 
+    Neovim: +v0.12.0 -v0.13.0 
 
 |plugins.txt|
 
@@ -58640,7 +58656,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |preview-popup|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
        Vim: +v8.1.1714 
 
 |preview-window|
@@ -58827,7 +58843,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |project-dir|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |prompt-buffer|
 
@@ -59362,7 +59378,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |q=|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |q?|
 
@@ -59529,7 +59545,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |quickfix-winfixbuf|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
        Vim: +v9.2.1038 
 
 |quickfix.txt|
@@ -60002,11 +60018,11 @@ A listing of helptags with the versions they became available or were removed.
 
 |remote-ssh|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |remote-ssh-reconnect|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |remote.txt|
 
@@ -60093,7 +60109,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |repl|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |replacing|
 
@@ -60139,7 +60155,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |restore-undo-cursor|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |restricted-mode|
 
@@ -60291,11 +60307,11 @@ A listing of helptags with the versions they became available or were removed.
 
 |rpcnotify()|
 
-    Neovim: +v0.1.0 -nightly 
+    Neovim: +v0.1.0 -v0.13.0 
 
 |rpcrequest()|
 
-    Neovim: +v0.1.0 -nightly 
+    Neovim: +v0.1.0 -v0.13.0 
 
 |rpcstart()|
 
@@ -61494,7 +61510,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |shm-u|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
        Vim: +v9.2.0425 
 
 |shm-w|
@@ -62745,11 +62761,11 @@ A listing of helptags with the versions they became available or were removed.
 
 |startreason-variable|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |starttime-variable|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |startup|
 
@@ -62822,7 +62838,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |stl-%0{|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
        Vim: +v9.2.0538 
 
 |stl-%@|
@@ -64485,17 +64501,17 @@ A listing of helptags with the versions they became available or were removed.
 
 |tab-page-commands|
 
-    Neovim: +v0.1.0 -nightly 
+    Neovim: +v0.1.0 -v0.13.0 
        Vim: +v7.0201 
 
 |tab-page-intro|
 
-    Neovim: +v0.1.0 -nightly 
+    Neovim: +v0.1.0 -v0.13.0 
        Vim: +v7.0201 
 
 |tab-page-other|
 
-    Neovim: +v0.1.0 -nightly 
+    Neovim: +v0.1.0 -v0.13.0 
        Vim: +v7.0201 
 
 |tabid|
@@ -64547,19 +64563,19 @@ A listing of helptags with the versions they became available or were removed.
 
 |tabpage-commands|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |tabpage-intro|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |tabpage-number|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |tabpage-other|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |tabpage-variable|
 
@@ -65393,7 +65409,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |terminal-concepts|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |terminal-config|
 
@@ -65405,7 +65421,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |terminal-conpty|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |terminal-cursor-style|
 
@@ -65496,7 +65512,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |terminal-ms-windows|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
        Vim: +v8.0.1290 
 
 |terminal-nospecial|
@@ -65913,7 +65929,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |text-object-define|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |text-objects|
 
@@ -66203,7 +66219,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |treesitter-incremental-selection|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |treesitter-language|
 
@@ -66574,7 +66590,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |tui-termdefs|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |tui.txt|
 
@@ -66720,6 +66736,10 @@ A listing of helptags with the versions they became available or were removed.
 
     Neovim: +v0.2.1 
 
+|ui-event-connect|
+
+    Neovim: +v0.13.0 
+
 |ui-event-grid_line|
 
     Neovim: +v0.3.2 
@@ -66734,7 +66754,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |ui-event-restart|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |ui-events|
 
@@ -66774,7 +66794,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |ui-lifecycle|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |ui-linegrid|
 
@@ -67063,7 +67083,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |user-idle|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |user-manual|
 
@@ -67072,7 +67092,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |useractive-variable|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |userdata|
 
@@ -67337,7 +67357,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |uv.address|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv.async_send()|
 
@@ -67381,227 +67401,227 @@ A listing of helptags with the versions they became available or were removed.
 
 |uv.constants.AF_APPLETALK|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv.constants.AF_ATMPVC|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv.constants.AF_AX25|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv.constants.AF_INET|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv.constants.AF_INET6|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv.constants.AF_IPX|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv.constants.AF_NETLINK|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv.constants.AF_PACKET|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv.constants.AF_UNIX|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv.constants.AF_X25|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv.constants.FS_UTIME_NOW|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv.constants.FS_UTIME_OMIT|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv.constants.SIGABRT|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv.constants.SIGALRM|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv.constants.SIGBREAK|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv.constants.SIGBUS|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv.constants.SIGCHLD|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv.constants.SIGCONT|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv.constants.SIGFPE|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv.constants.SIGHUP|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv.constants.SIGILL|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv.constants.SIGINT|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv.constants.SIGIO|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv.constants.SIGIOT|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv.constants.SIGKILL|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv.constants.SIGLOST|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv.constants.SIGPIPE|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv.constants.SIGPOLL|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv.constants.SIGPROF|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv.constants.SIGPWR|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv.constants.SIGQUIT|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv.constants.SIGSEGV|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv.constants.SIGSTKFLT|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv.constants.SIGSTOP|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv.constants.SIGSYS|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv.constants.SIGTERM|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv.constants.SIGTRAP|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv.constants.SIGTSTP|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv.constants.SIGTTIN|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv.constants.SIGTTOU|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv.constants.SIGURG|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv.constants.SIGUSR1|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv.constants.SIGUSR2|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv.constants.SIGVTALRM|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv.constants.SIGWINCH|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv.constants.SIGXCPU|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv.constants.SIGXFSZ|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv.constants.SOCK_DGRAM|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv.constants.SOCK_RAW|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv.constants.SOCK_RDM|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv.constants.SOCK_SEQPACKET|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv.constants.SOCK_STREAM|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv.constants.TTY_MODE_IO|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv.constants.TTY_MODE_NORMAL|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv.constants.TTY_MODE_RAW|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv.constants.TTY_MODE_RAW_VT|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv.cpu_info()|
 
@@ -67609,11 +67629,11 @@ A listing of helptags with the versions they became available or were removed.
 
 |uv.cpu_info.cpu_info|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv.cpu_info.cpu_info.times|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv.cpumask_size()|
 
@@ -67665,7 +67685,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |uv.fs_copyfile.flags|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv.fs_event_getpath()|
 
@@ -67677,7 +67697,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |uv.fs_event_start.flags|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv.fs_event_stop()|
 
@@ -67801,11 +67821,11 @@ A listing of helptags with the versions they became available or were removed.
 
 |uv.fs_stat.result|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv.fs_stat.result.time|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv.fs_statfs()|
 
@@ -67813,7 +67833,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |uv.fs_statfs.result|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv.fs_symlink()|
 
@@ -67857,7 +67877,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |uv.getaddrinfo.hints|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv.getgid()|
 
@@ -67869,11 +67889,11 @@ A listing of helptags with the versions they became available or were removed.
 
 |uv.getnameinfo.address|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv.getpid()|
 
-    Neovim: +v0.8.0 -nightly 
+    Neovim: +v0.8.0 -v0.13.0 
 
 |uv.getrusage()|
 
@@ -67881,11 +67901,11 @@ A listing of helptags with the versions they became available or were removed.
 
 |uv.getrusage.result|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv.getrusage.result.time|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv.getrusage_thread()|
 
@@ -67937,7 +67957,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |uv.interface_addresses.addresses|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv.is_active()|
 
@@ -67985,19 +68005,19 @@ A listing of helptags with the versions they became available or were removed.
 
 |uv.luv_dir_t|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv.luv_sem_t|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv.luv_thread_t|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv.luv_work_ctx_t|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv.metrics_idle_time()|
 
@@ -68009,7 +68029,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |uv.metrics_info.info|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv.new_async()|
 
@@ -68093,7 +68113,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |uv.os_get_passwd.passwd|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv.os_getenv()|
 
@@ -68137,7 +68157,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |uv.os_uname.info|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv.os_unsetenv()|
 
@@ -68149,7 +68169,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |uv.pipe.fds|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv.pipe_bind()|
 
@@ -68313,7 +68333,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |uv.socketinfo|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv.socketpair()|
 
@@ -68325,11 +68345,11 @@ A listing of helptags with the versions they became available or were removed.
 
 |uv.spawn-options|
 
-    Neovim: +v0.8.0 -nightly 
+    Neovim: +v0.8.0 -v0.13.0 
 
 |uv.spawn.options|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv.stop()|
 
@@ -68381,15 +68401,15 @@ A listing of helptags with the versions they became available or were removed.
 
 |uv.tcp_write_queue_size()|
 
-    Neovim: +v0.8.0 -nightly 
+    Neovim: +v0.8.0 -v0.13.0 
 
 |uv.thread.getpriority()|
 
-    Neovim: +v0.10.0 -nightly 
+    Neovim: +v0.10.0 -v0.13.0 
 
 |uv.thread.setpriority()|
 
-    Neovim: +v0.10.0 -nightly 
+    Neovim: +v0.10.0 -v0.13.0 
 
 |uv.thread_detach()|
 
@@ -68413,7 +68433,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |uv.thread_getpriority()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv.thread_join()|
 
@@ -68433,7 +68453,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |uv.thread_setpriority()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv.timer_again()|
 
@@ -68497,7 +68517,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |uv.udp_bind.flags|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv.udp_connect()|
 
@@ -68529,7 +68549,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |uv.udp_recv_start.callback.addr|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv.udp_recv_stop()|
 
@@ -68597,103 +68617,103 @@ A listing of helptags with the versions they became available or were removed.
 
 |uv.uv_async_t|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv.uv_check_t|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv.uv_connect_t|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv.uv_fs_event_t|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv.uv_fs_poll_t|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv.uv_fs_t|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv.uv_getaddrinfo_t|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv.uv_getnameinfo_t|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv.uv_handle_t|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv.uv_idle_t|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv.uv_pipe_t|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv.uv_poll_t|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv.uv_prepare_t|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv.uv_process_t|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv.uv_req_t|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv.uv_shutdown_t|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv.uv_signal_t|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv.uv_stream_t|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv.uv_tcp_t|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv.uv_timer_t|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv.uv_tty_t|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv.uv_udp_send_t|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv.uv_udp_t|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv.uv_work_t|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv.uv_write_t|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv.version()|
 
@@ -68717,7 +68737,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |uv.write_nwritten()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv.wtf8_length_as_utf16()|
 
@@ -68733,7 +68753,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |uv_async_t:send()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv_check_t|
 
@@ -68741,15 +68761,15 @@ A listing of helptags with the versions they became available or were removed.
 
 |uv_check_t:start()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv_check_t:stop()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv_connect_t|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv_fs_event_t|
 
@@ -68757,15 +68777,15 @@ A listing of helptags with the versions they became available or were removed.
 
 |uv_fs_event_t:getpath()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv_fs_event_t:start()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv_fs_event_t:stop()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv_fs_poll_t|
 
@@ -68773,15 +68793,15 @@ A listing of helptags with the versions they became available or were removed.
 
 |uv_fs_poll_t:getpath()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv_fs_poll_t:start()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv_fs_poll_t:stop()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv_fs_t|
 
@@ -68789,11 +68809,11 @@ A listing of helptags with the versions they became available or were removed.
 
 |uv_getaddrinfo_t|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv_getnameinfo_t|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv_handle_t|
 
@@ -68801,43 +68821,43 @@ A listing of helptags with the versions they became available or were removed.
 
 |uv_handle_t:close()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv_handle_t:fileno()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv_handle_t:get_type()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv_handle_t:has_ref()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv_handle_t:is_active()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv_handle_t:is_closing()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv_handle_t:recv_buffer_size()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv_handle_t:ref()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv_handle_t:send_buffer_size()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv_handle_t:unref()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv_idle_t|
 
@@ -68845,11 +68865,11 @@ A listing of helptags with the versions they became available or were removed.
 
 |uv_idle_t:start()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv_idle_t:stop()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv_loop_t|
 
@@ -68861,47 +68881,47 @@ A listing of helptags with the versions they became available or were removed.
 
 |uv_pipe_t:bind()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv_pipe_t:bind2()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv_pipe_t:chmod()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv_pipe_t:connect()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv_pipe_t:connect2()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv_pipe_t:getpeername()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv_pipe_t:getsockname()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv_pipe_t:open()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv_pipe_t:pending_count()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv_pipe_t:pending_instances()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv_pipe_t:pending_type()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv_poll_t|
 
@@ -68909,11 +68929,11 @@ A listing of helptags with the versions they became available or were removed.
 
 |uv_poll_t:start()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv_poll_t:stop()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv_prepare_t|
 
@@ -68921,11 +68941,11 @@ A listing of helptags with the versions they became available or were removed.
 
 |uv_prepare_t:start()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv_prepare_t:stop()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv_process_t|
 
@@ -68933,11 +68953,11 @@ A listing of helptags with the versions they became available or were removed.
 
 |uv_process_t:get_pid()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv_process_t:kill()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv_req_t|
 
@@ -68945,15 +68965,15 @@ A listing of helptags with the versions they became available or were removed.
 
 |uv_req_t:cancel()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv_req_t:get_type()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv_shutdown_t|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv_signal_t|
 
@@ -68961,15 +68981,15 @@ A listing of helptags with the versions they became available or were removed.
 
 |uv_signal_t:start()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv_signal_t:start_oneshot()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv_signal_t:stop()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv_stream_t|
 
@@ -68977,55 +68997,55 @@ A listing of helptags with the versions they became available or were removed.
 
 |uv_stream_t:accept()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv_stream_t:get_write_queue_size()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv_stream_t:is_readable()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv_stream_t:is_writable()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv_stream_t:listen()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv_stream_t:read_start()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv_stream_t:read_stop()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv_stream_t:set_blocking()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv_stream_t:shutdown()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv_stream_t:try_write()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv_stream_t:try_write2()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv_stream_t:write()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv_stream_t:write2()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv_tcp_t|
 
@@ -69033,39 +69053,39 @@ A listing of helptags with the versions they became available or were removed.
 
 |uv_tcp_t:bind()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv_tcp_t:close_reset()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv_tcp_t:connect()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv_tcp_t:getpeername()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv_tcp_t:getsockname()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv_tcp_t:keepalive()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv_tcp_t:nodelay()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv_tcp_t:open()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv_tcp_t:simultaneous_accepts()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv_timer_t|
 
@@ -69073,27 +69093,27 @@ A listing of helptags with the versions they became available or were removed.
 
 |uv_timer_t:again()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv_timer_t:get_due_in()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv_timer_t:get_repeat()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv_timer_t:set_repeat()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv_timer_t:start()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv_timer_t:stop()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv_tty_t|
 
@@ -69101,15 +69121,15 @@ A listing of helptags with the versions they became available or were removed.
 
 |uv_tty_t:get_winsize()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv_tty_t:set_mode()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv_udp_send_t|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv_udp_t|
 
@@ -69117,91 +69137,91 @@ A listing of helptags with the versions they became available or were removed.
 
 |uv_udp_t:bind()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv_udp_t:connect()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv_udp_t:get_send_queue_count()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv_udp_t:get_send_queue_size()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv_udp_t:getpeername()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv_udp_t:getsockname()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv_udp_t:open()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv_udp_t:recv_start()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv_udp_t:recv_stop()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv_udp_t:send()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv_udp_t:set_broadcast()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv_udp_t:set_membership()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv_udp_t:set_multicast_interface()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv_udp_t:set_multicast_loop()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv_udp_t:set_multicast_ttl()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv_udp_t:set_source_membership()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv_udp_t:set_ttl()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv_udp_t:try_send()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv_udp_t:try_send2()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv_work_t|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv_write_t|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |uv_write_t:nwritten()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |v|
 
@@ -69254,7 +69274,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |v:cascading|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |v:char|
 
@@ -69359,7 +69379,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |v:exitreason|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |v:false|
 
@@ -69632,11 +69652,11 @@ A listing of helptags with the versions they became available or were removed.
 
 |v:startreason|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |v:starttime|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |v:statusmsg|
 
@@ -69806,7 +69826,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |v:useractive|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |v:val|
 
@@ -70009,11 +70029,11 @@ A listing of helptags with the versions they became available or were removed.
 
 |v_Q|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |v_Q-default|
 
-    Neovim: +v0.10.0 -nightly 
+    Neovim: +v0.10.0 -v0.13.0 
 
 |v_R|
 
@@ -70051,7 +70071,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |v_[N|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |v_[n|
 
@@ -70063,7 +70083,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |v_]N|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |v_]n|
 
@@ -70135,7 +70155,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |v_al|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |v_an|
 
@@ -70404,7 +70424,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |v_il|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |v_in|
 
@@ -70496,7 +70516,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |v_zq|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |v_zy|
 
@@ -71050,7 +71070,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |vim.Log|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |vim.NIL|
 
@@ -71078,7 +71098,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |vim.Uri|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |vim.VersionRange|
 
@@ -71090,59 +71110,59 @@ A listing of helptags with the versions they became available or were removed.
 
 |vim.async|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |vim.async.Closable|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |vim.async.Semaphore|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |vim.async.Task|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |vim.async.await()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |vim.async.checkpoint()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |vim.async.is_closing()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |vim.async.iter()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |vim.async.pawait()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |vim.async.run()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |vim.async.semaphore()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |vim.async.sleep()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |vim.async.timeout()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |vim.async.wrap()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |vim.b|
 
@@ -71403,7 +71423,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |vim.filetype.inspect()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |vim.filetype.match()|
 
@@ -71455,7 +71475,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |vim.fs.mkdir()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |vim.fs.normalize()|
 
@@ -71483,11 +71503,11 @@ A listing of helptags with the versions they became available or were removed.
 
 |vim.fs.slug()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |vim.fs.write()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |vim.g|
 
@@ -71576,11 +71596,11 @@ A listing of helptags with the versions they became available or were removed.
 
 |vim.hl.hl_op()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |vim.hl.on_yank()|
 
-    Neovim: +v0.11.0 -nightly 
+    Neovim: +v0.11.0 -v0.13.0 
 
 |vim.hl.priorities|
 
@@ -71612,19 +71632,19 @@ A listing of helptags with the versions they became available or were removed.
 
 |vim.inspect_pos.ExtmarkItem|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |vim.inspect_pos.Item|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |vim.inspect_pos.SyntaxItem|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |vim.inspect_pos.TSItem|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |vim.inspector|
 
@@ -71648,7 +71668,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |vim.isnil()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |vim.iter|
 
@@ -71736,11 +71756,11 @@ A listing of helptags with the versions they became available or were removed.
 
 |vim.log|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |vim.log.get_level()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |vim.log.levels|
 
@@ -71748,15 +71768,15 @@ A listing of helptags with the versions they became available or were removed.
 
 |vim.log.new()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |vim.log.set_format_func()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |vim.log.set_level()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |vim.loop|
 
@@ -71852,7 +71872,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |vim.lsp|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |vim.lsp.Client|
 
@@ -71876,11 +71896,11 @@ A listing of helptags with the versions they became available or were removed.
 
 |vim.lsp.LocationOpts|
 
-    Neovim: +v0.10.0 -nightly 
+    Neovim: +v0.10.0 -v0.13.0 
 
 |vim.lsp.LocationOpts.OnList|
 
-    Neovim: +v0.10.0 -nightly 
+    Neovim: +v0.10.0 -v0.13.0 
 
 |vim.lsp.buf.add_workspace_folder()|
 
@@ -72380,11 +72400,11 @@ A listing of helptags with the versions they became available or were removed.
 
 |vim.lsp.rpc.Client|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |vim.lsp.rpc.PublicClient|
 
-    Neovim: +v0.10.0 -nightly 
+    Neovim: +v0.10.0 -v0.13.0 
 
 |vim.lsp.rpc.connect()|
 
@@ -72396,11 +72416,11 @@ A listing of helptags with the versions they became available or were removed.
 
 |vim.lsp.rpc.notify()|
 
-    Neovim: +v0.5.0 -nightly 
+    Neovim: +v0.5.0 -v0.13.0 
 
 |vim.lsp.rpc.request()|
 
-    Neovim: +v0.5.0 -nightly 
+    Neovim: +v0.5.0 -v0.13.0 
 
 |vim.lsp.rpc.rpc_response_error()|
 
@@ -72500,7 +72520,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |vim.lsp.util.character_offset()|
 
-    Neovim: +v0.5.0 -nightly 
+    Neovim: +v0.5.0 -v0.13.0 
 
 |vim.lsp.util.close_preview_autocmd()|
 
@@ -72692,7 +72712,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |vim.nonnil()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |vim.notify()|
 
@@ -72704,7 +72724,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |vim.npcall()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |vim.o|
 
@@ -72748,7 +72768,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |vim.pack-commands|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |vim.pack-directory|
 
@@ -72768,11 +72788,11 @@ A listing of helptags with the versions they became available or were removed.
 
 |vim.pack-manifest|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |vim.pack.Manifest|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |vim.pack.Spec|
 
@@ -72808,43 +72828,43 @@ A listing of helptags with the versions they became available or were removed.
 
 |vim.pos.cursor()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |vim.pos.extmark()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |vim.pos.lsp()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |vim.pos.mark()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |vim.pos.offset()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |vim.pos.to_cursor()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |vim.pos.to_extmark()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |vim.pos.to_lsp()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |vim.pos.to_mark()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |vim.pos.to_offset()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |vim.pretty_print()|
 
@@ -72860,39 +72880,39 @@ A listing of helptags with the versions they became available or were removed.
 
 |vim.range.extmark()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |vim.range.has()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |vim.range.intersect()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |vim.range.is_empty()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |vim.range.lsp()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |vim.range.mark()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |vim.range.to_extmark()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |vim.range.to_lsp()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |vim.range.to_mark()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |vim.re|
 
@@ -73125,11 +73145,11 @@ A listing of helptags with the versions they became available or were removed.
 
 |vim.treesitter|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |vim.treesitter.CaptureInfo|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |vim.treesitter.Query|
 
@@ -73141,7 +73161,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |vim.treesitter.get_captures()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |vim.treesitter.get_captures_at_cursor()|
 
@@ -73149,7 +73169,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |vim.treesitter.get_captures_at_pos()|
 
-    Neovim: +v0.9.0 -nightly 
+    Neovim: +v0.9.0 -v0.13.0 
 
 |vim.treesitter.get_node()|
 
@@ -73269,7 +73289,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |vim.treesitter.select()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |vim.treesitter.start()|
 
@@ -73297,19 +73317,19 @@ A listing of helptags with the versions they became available or were removed.
 
 |vim.ui.img|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |vim.ui.img.del()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |vim.ui.img.get()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |vim.ui.img.set()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |vim.ui.input()|
 
@@ -73341,75 +73361,75 @@ A listing of helptags with the versions they became available or were removed.
 
 |vim.uri.decode()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |vim.uri.decode_query()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |vim.uri.encode()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |vim.uri.encode_query()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |vim.uri.from_buf()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |vim.uri.from_fname()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |vim.uri.join()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |vim.uri.new()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |vim.uri.normalize()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |vim.uri.parse()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |vim.uri.to_buf()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |vim.uri.to_fname()|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |vim.uri_decode()|
 
-    Neovim: +v0.10.0 -nightly 
+    Neovim: +v0.10.0 -v0.13.0 
 
 |vim.uri_encode()|
 
-    Neovim: +v0.10.0 -nightly 
+    Neovim: +v0.10.0 -v0.13.0 
 
 |vim.uri_from_bufnr()|
 
-    Neovim: +v0.5.0 -nightly 
+    Neovim: +v0.5.0 -v0.13.0 
 
 |vim.uri_from_fname()|
 
-    Neovim: +v0.5.0 -nightly 
+    Neovim: +v0.5.0 -v0.13.0 
 
 |vim.uri_to_bufnr()|
 
-    Neovim: +v0.5.0 -nightly 
+    Neovim: +v0.5.0 -v0.13.0 
 
 |vim.uri_to_fname()|
 
-    Neovim: +v0.5.0 -nightly 
+    Neovim: +v0.5.0 -v0.13.0 
 
 |vim.uv|
 
@@ -74042,7 +74062,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |vimscript.txt|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |vimtutor|
 
@@ -74085,7 +74105,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |visual-fixed-size|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |visual-index|
 
@@ -74643,7 +74663,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |window-hidden|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |window-move-cursor|
 
@@ -74657,7 +74677,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |window-number|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |window-resize|
 
@@ -74856,7 +74876,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |workspace-dir|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |wrap-off|
 
@@ -74951,6 +74971,10 @@ A listing of helptags with the versions they became available or were removed.
 
     Neovim: +v0.1.0 -v0.6.0 
        Vim: +v7.0001 
+
+|x11-clientserver-gtk4|
+
+       Vim: +v9.2.1500 
 
 |x11-cut-buffer|
 
@@ -75447,50 +75471,50 @@ A listing of helptags with the versions they became available or were removed.
 
 |zip-contents|
 
-    Neovim: +v0.1.0 -nightly 
+    Neovim: +v0.1.0 -v0.13.0 
        Vim: +v7.0148 
 
 |zip-copyright|
 
-    Neovim: +v0.1.0 -nightly 
+    Neovim: +v0.1.0 -v0.13.0 
        Vim: +v7.0148 
 
 |zip-extension|
 
-    Neovim: +v0.1.0 -nightly 
+    Neovim: +v0.1.0 -v0.13.0 
        Vim: +v7.1b 
 
 |zip-history|
 
-    Neovim: +v0.1.0 -nightly 
+    Neovim: +v0.1.0 -v0.13.0 
        Vim: +v7.0148 
 
 |zip-limitations|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |zip-manual|
 
-    Neovim: +v0.1.0 -nightly 
+    Neovim: +v0.1.0 -v0.13.0 
        Vim: +v7.0148 
 
 |zip-mappings|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |zip-usage|
 
-    Neovim: +v0.1.0 -nightly 
+    Neovim: +v0.1.0 -v0.13.0 
        Vim: +v7.0148 
 
 |zip-x|
 
-    Neovim: +v0.2.0 -nightly 
+    Neovim: +v0.2.0 -v0.13.0 
        Vim: +v8.0.0006 
 
 |zip.txt|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
        Vim: +v7.0148 -v7.0e06 
 
 |zip_shq|
@@ -75534,7 +75558,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |zq|
 
-    Neovim: +nightly 
+    Neovim: +v0.13.0 
 
 |zr|
 
