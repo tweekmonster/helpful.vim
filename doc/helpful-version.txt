@@ -1,4 +1,4 @@
-*helpful-version.txt*  Generated: 2026-12-10 12:57:55 UTC
+*helpful-version.txt*  Generated: 2026-12-11 13:39:33 UTC
 
 A listing of helptags with the versions they became available or were removed.
 
@@ -55814,6 +55814,14 @@ A listing of helptags with the versions they became available or were removed.
 |news-0.12.txt|
 
     Neovim: +v0.13.0 
+
+|news-0.13|
+
+    Neovim: +nightly 
+
+|news-0.13.txt|
+
+    Neovim: +nightly 
 
 |news-0.9|
 
