@@ -7995,6 +7995,7 @@ dev-tools-tuineovim:v0.12.0,
 dev-uineovim:v0.2.0,
 dev-ui-eventsneovim:v0.12.0,
 dev-ui-multigridneovim:v0.12.0,
+dev-ui-securityneovim:dev,
 dev-vimpatchneovim:v0.10.0,
 dev-vimpatch-code-differencesneovim:v0.10.0,v0.13.0
 dev-vimpatch-diffneovim:v0.13.0,
@@ -8672,9 +8673,9 @@ ft-groff-syntaxneovim:v0.1.0,vim:v7.0139,
 ft-gsp-syntaxneovim:v0.1.0,vim:v7.0139,
 ft-hareneovim:v0.11.0,vim:v9.1.0442,
 ft-hare-indentvim:v9.1.1743,
-ft-hare-introvim:v9.1.1743,
-ft-hare-pluginvim:v9.1.1743,
-ft-haredoc-pluginvim:v9.1.1743,
+ft-hare-introneovim:dev,vim:v9.1.1743,
+ft-hare-pluginneovim:dev,vim:v9.1.1743,
+ft-haredoc-pluginneovim:dev,vim:v9.1.1743,
 ft-haskell-syntaxneovim:v0.1.0,vim:v7.0139,
 ft-help-omnineovim:v0.12.0,vim:v9.1.1289,
 ft-html-indentneovim:v0.1.0,vim:v7.3.1181,
@@ -8974,7 +8975,7 @@ g:hare_makeprg_paramsvim:v9.1.1743,
 g:hare_recommended_styleneovim:v0.11.0,vim:v9.1.0442,
 g:hare_space_errorneovim:v0.11.0,vim:v9.1.0442,
 g:hare_symbol_operatorsvim:v9.1.1743,v9.1.2134
-g:haredoc_search_depthneovim:v0.11.0,vim:v9.1.0442,v9.1.1743
+g:haredoc_search_depthneovim:v0.11.0,devvim:v9.1.0442,v9.1.1743
 g:healthneovim:v0.11.0,
 g:help_example_languagesvim:v9.1.0962,
 g:html_charset_overrideneovim:v0.1.0,v0.10.0vim:v7.3.616,
@@ -9575,11 +9576,11 @@ hangulvim:v7.0001,
 hangulin.txtvim:v7.0001,
 hareneovim:v0.11.0,vim:v9.1.0442,
 hare-foldingvim:v9.1.2134,
-hare-introneovim:v0.11.0,vim:v9.1.0442,v9.1.1743
-hare-pluginneovim:v0.11.0,vim:v9.1.0442,v9.1.1743
-hare-settingsneovim:v0.11.0,vim:v9.1.0442,v9.1.1743
+hare-introneovim:v0.11.0,devvim:v9.1.0442,v9.1.1743
+hare-pluginneovim:v0.11.0,devvim:v9.1.0442,v9.1.1743
+hare-settingsneovim:v0.11.0,devvim:v9.1.0442,v9.1.1743
 hare-symbol-operatorsvim:v9.1.2134,
-hare.vimvim:v9.1.1743,
+hare.vimneovim:dev,vim:v9.1.1743,
 has()neovim:v0.1.0,vim:v7.0001,
 has-patchneovim:v0.1.0,vim:v7.0001,
 has-pythonneovim:v0.1.0,vim:v7.3.188,
