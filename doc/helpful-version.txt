@@ -1,4 +1,4 @@
-*helpful-version.txt*  Generated: 2026-12-19 03:51:39 UTC
+*helpful-version.txt*  Generated: 2026-12-20 03:39:54 UTC
 
 A listing of helptags with the versions they became available or were removed.
 
@@ -37863,7 +37863,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |dev-ui-security|
 
-    Neovim: +dev 
+    Neovim: +nightly 
 
 |dev-vimpatch|
 
@@ -41031,17 +41031,17 @@ A listing of helptags with the versions they became available or were removed.
 
 |ft-hare-intro|
 
-    Neovim: +dev 
+    Neovim: +nightly 
        Vim: +v9.1.1743 
 
 |ft-hare-plugin|
 
-    Neovim: +dev 
+    Neovim: +nightly 
        Vim: +v9.1.1743 
 
 |ft-haredoc-plugin|
 
-    Neovim: +dev 
+    Neovim: +nightly 
        Vim: +v9.1.1743 
 
 |ft-haskell-syntax|
@@ -42486,7 +42486,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |g:haredoc_search_depth|
 
-    Neovim: +v0.11.0 -dev 
+    Neovim: +v0.11.0 -nightly 
        Vim: +v9.1.0442 -v9.1.1743 
 
 |g:health|
@@ -45333,17 +45333,17 @@ A listing of helptags with the versions they became available or were removed.
 
 |hare-intro|
 
-    Neovim: +v0.11.0 -dev 
+    Neovim: +v0.11.0 -nightly 
        Vim: +v9.1.0442 -v9.1.1743 
 
 |hare-plugin|
 
-    Neovim: +v0.11.0 -dev 
+    Neovim: +v0.11.0 -nightly 
        Vim: +v9.1.0442 -v9.1.1743 
 
 |hare-settings|
 
-    Neovim: +v0.11.0 -dev 
+    Neovim: +v0.11.0 -nightly 
        Vim: +v9.1.0442 -v9.1.1743 
 
 |hare-symbol-operators|
@@ -45352,7 +45352,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |hare.vim|
 
-    Neovim: +dev 
+    Neovim: +nightly 
        Vim: +v9.1.1743 
 
 |has()|
