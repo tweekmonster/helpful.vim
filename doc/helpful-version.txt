@@ -1,4 +1,4 @@
-*helpful-version.txt*  Generated: 2026-12-20 03:39:54 UTC
+*helpful-version.txt*  Generated: 2026-12-24 04:52:46 UTC
 
 A listing of helptags with the versions they became available or were removed.
 
@@ -22779,7 +22779,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |E1227|
 
-       Vim: +v8.2.4296 
+       Vim: +v8.2.4296 -v9.2.1574 
 
 |E1228|
 
@@ -22902,7 +22902,7 @@ A listing of helptags with the versions they became available or were removed.
 |E1252|
 
     Neovim: +v0.13.0 
-       Vim: +v8.2.4296 
+       Vim: +v8.2.4296 -v9.2.1574 
 
 |E1253|
 
@@ -34244,17 +34244,29 @@ A listing of helptags with the versions they became available or were removed.
 |builtin-function-details|
 
     Neovim: +v0.7.0 -v0.12.0 
-       Vim: +v8.2.3917 
+       Vim: +v8.2.3917 -v9.2.1574 
 
 |builtin-function-list|
 
     Neovim: +v0.7.0 -v0.10.0 
-       Vim: +v8.2.3917 
+       Vim: +v8.2.3917 -v9.2.1574 
 
 |builtin-functions|
 
     Neovim: +v0.7.0 -v0.12.0 
        Vim: +v8.2.3917 
+
+|builtin-functions-details|
+
+       Vim: +v9.2.1574 
+
+|builtin-functions-errors|
+
+       Vim: +v9.2.1574 
+
+|builtin-functions-list|
+
+       Vim: +v9.2.1574 
 
 |builtin-object-methods|
 
@@ -41895,7 +41907,7 @@ A listing of helptags with the versions they became available or were removed.
 |function-list|
 
     Neovim: +v0.1.0 
-       Vim: +v7.0001 
+       Vim: +v7.0001 -v9.2.1574 
 
 |function-range-example|
 
@@ -41916,6 +41928,10 @@ A listing of helptags with the versions they became available or were removed.
 
     Neovim: +v0.1.0 
        Vim: +v7.0001 
+
+|functions-lists|
+
+       Vim: +v9.2.1574 
 
 |fuzzy-file-picker|
 
@@ -58348,11 +58364,15 @@ A listing of helptags with the versions they became available or were removed.
 
 |popup-function-details|
 
-       Vim: +v8.1.1628 
+       Vim: +v8.1.1628 -v9.2.1574 
 
 |popup-functions|
 
        Vim: +v8.1.1329 
+
+|popup-functions-details|
+
+       Vim: +v9.2.1574 
 
 |popup-image|
 
@@ -65496,11 +65516,15 @@ A listing of helptags with the versions they became available or were removed.
 
 |terminal-function-details|
 
-       Vim: +v8.1.1629 
+       Vim: +v8.1.1629 -v9.2.1574 
 
 |terminal-functions|
 
        Vim: +v8.0.1007 
+
+|terminal-functions-details|
+
+       Vim: +v9.2.1574 
 
 |terminal-info|
 
@@ -73570,6 +73594,10 @@ A listing of helptags with the versions they became available or were removed.
 |vim9-boolean|
 
        Vim: +v8.2.3913 
+
+|vim9-builtin-functions-errors|
+
+       Vim: +v9.2.1574 
 
 |vim9-class|
 
