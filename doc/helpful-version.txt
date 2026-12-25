@@ -1,4 +1,4 @@
-*helpful-version.txt*  Generated: 2026-12-24 04:52:46 UTC
+*helpful-version.txt*  Generated: 2026-12-25 04:38:24 UTC
 
 A listing of helptags with the versions they became available or were removed.
 
@@ -22202,7 +22202,7 @@ A listing of helptags with the versions they became available or were removed.
 
 |E1108|
 
-       Vim: +v8.2.4258 -v9.0.1403 
+       Vim: +v9.2.1588 -v9.0.1403 
 
 |E1109|
 
